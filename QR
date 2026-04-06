@@ -1,0 +1,7 @@
+<div style="text-align:center; padding:20px;">
+  <h3>Scan & Pay via UPI</h3>
+  <a href="upi://pay?pa=8096434303@hdfc&pn=GD%20OVERSEAS&am=100&cu=INR" target="_blank">
+    <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=upi://pay?pa=8096434303@hdfc&pn=GD%20OVERSEAS&am=100&cu=INR" alt="UPI QR Code" width="200" height="200">
+  </a>
+  <p style="margin-top: 15px; font-size: 14px; color: #666;">Scan this QR code to make a payment</p>
+</div>

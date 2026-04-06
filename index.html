@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GD Hostel</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+<!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+    <div class="container">
+     <a class="navbar-brand fw-bold text-warning" href="#">Wanderlust Hostel</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+  <div class="collapse navbar-collapse" id="nav">
+    <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Rooms</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Amenities</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+
+        <a href="#" class="btn btn-warning ms-3">Book Now</a>
+        </div>
+        </div>
+    </nav>
+
+<!-- Hero Section -->
+<section class="hero">
+ <div class="overlay"></div>
+
+ <div class="container text-center hero-content">
+ <p class="location">📍 Pattabhipuram, Guntur</p>
+
+  <h1>
+    Where Stories <br>
+    <span>Begin</span>
+    </h1>
+
+    <p class="subtitle">
+    More than a hostel — a community of travelers sharing unforgettable
+    moments in the heart of Guntur.
+    </p>
+
+    <a href="#" class="btn explore-btn">Explore Rooms</a>
+
+    <div class="rating mt-3">
+    ⭐⭐⭐⭐⭐ <span>4.8 — 2,400+ reviews</span>
+    </div>
+
+<!-- Stats -->
+ <div class="row mt-5 text-white stats">
+  <div class="col-md-4">
+    <h4>50,000+</h4>
+    <p>Happy Guests</p>
+        </div>
+ <div class="col-md-4">
+     <h4>City Center</h4>
+     <p>Prime Location</p>
+        </div>
+        <div class="col-md-4">
+      <h4>#1 Rated</h4>
+      <p>GD Hostels</p>
+         </div>
+    </div>
+    </div>
+</section>
+<!-- Rooms Section -->
+<section class="rooms py-5">
+<div class="container text-center">
+
+ <p class="section-subtitle">ACCOMMODATION</p>
+ <h2 class="section-title">Find Your Perfect Stay</h2>
+    <p class="section-desc">
+        From budget-friendly dorms to private retreats, we have a space for
+        every kind of traveler.
+    </p>
+
+            <div class="row mt-5">
+
+                <!-- Card 1 -->
+                <div class="col-md-4">
+                    <div class="room-card">
+                        <div class="room-img">
+                            <img src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5" class="img-fluid">
+                            <span class="price">₹5500 per month</span>
+                        </div>
+                        <div class="room-content text-start">
+                            <small>👥 6-8 beds</small>
+                            <h4>Mixed Dormitory</h4>
+                            <p>
+                                Comfy bunk beds with personal lockers, reading lights,
+                                and privacy curtains.
+                            </p>
+                            <div class="features">
+                                <span>Free WiFi</span>
+                                <span>Personal Locker</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!--BOOK BUTTON-->
+                    <a href="#" class="btn book-btn w-100 mt-3">Book Now</a>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-md-4">
+                    <div class="room-card">
+                        <div class="room-img">
+                            <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511" class="img-fluid">
+                            <span class="price">₹ 7000 per month</span>
+                        </div>
+                        <div class="room-content text-start">
+                            <small>👥 2 guests</small>
+                            <h4>Private Double</h4>
+                            <p>
+                                A cozy private room with ensuite bathroom — perfect
+                                for couples or solo travelers.
+                            </p>
+                            <div class="features">
+                                <span>Ensuite Bath</span>
+                                <span>Free WiFi</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!--BOOK BUTTON-->
+                    <a href="#" class="btn book-btn w-100 mt-3">Book Now</a>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-md-4">
+                    <div class="room-card">
+                        <div class="room-img">
+                            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b" class="img-fluid">
+                            <span class="price">₹ 6000 per month</span>
+                        </div>
+                        <div class="room-content text-start">
+                            <small>👥 4-6 beds</small>
+                            <h4>Male-Only Dorm</h4>
+                            <p>
+                                A safe and welcoming space designed exclusively for Men
+                                travelers with extra amenities.
+                            </p>
+                            <div class="features">
+                                <span>Men Only</span>
+                                <span>Hair Dryer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!--BOOK BUTTON-->
+                    <a href="#" class="btn book-btn w-100 mt-3">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Food Carousel Section -->
+    <section class="food py-5 bg-light">
+        <div class="container text-center">
+
+            <p class="section-subtitle">DINING</p>
+            <h2 class="section-title">Delicious Food</h2>
+            <p class="section-desc">
+                Enjoy fresh meals, local flavors, and a vibrant dining experience.
+            </p>
+
+            <div id="foodCarousel" class="carousel slide mt-5" data-bs-ride="carousel">
+                <div class="carousel-inner">
+
+                    <!-- Slide 1 -->
+                    <div class="carousel-item active">
+                        <div class="row">
+                            <h1>Monday</h1>
+                            <div class="col-md-4">
+                                <div class="food-card">
+                                    <img src="https://i.pinimg.com/736x/6e/ce/8d/6ece8d9a9ad234ea9813cd29397ae44f.jpg">
+                                    <div class="food-content">
+                                        <h4>Breakfast Buffet</h4>
+                                        <p>Morning vibes and breakfast goals.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="food-card">
+                                    <img src="https://i.pinimg.com/1200x/40/10/42/40104267d328cbc0f9914ffc9795e59e.jpg">
+                                    <div class="food-content">
+                                        <h4>Local dishes</h4>
+                                        <p>Authentic south indian dishes.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="food-card">
+                                    <img src="https://i.pinimg.com/736x/48/a1/fc/48a1fc637f9cbd783927799bbe8588da.jpg">
+                                    <div class="food-content">
+                                        <h4>Dinner</h4>
+                                        <p>Relax Dinner.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="carousel-item">
+                        <div class="row">
+                            <h1>Tuesday</h1>
+                            <div class="col-md-4">
+                                <div class="food-card">
+                                    <img src="https://i.pinimg.com/1200x/99/ee/a0/99eea08c91fdadd332686fa9832d9d47.jpg">
+                                    <div class="food-content">
+                                        <h4>South indian dosa</h4>
+                                        <p>Fresh breakfast.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="food-card">
+                                    <img src="https://i.pinimg.com/1200x/c7/01/8a/c7018ac0bb26c8eb082001ca152348d2.jpg">
+                                    <div class="food-content">
+                                        <h4>Lunch</h4>
+                                        <p>Hot lunch.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="food-card">
+                                    <img src="https://i.pinimg.com/736x/69/08/fb/6908fb61e94c5b2e9f5426e26c50fb4a.jpg">
+                                    <div class="food-content">
+                                        <h4>Dinner</h4>
+                                        <p>Tamil Nadu Special</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Slide 3 -->
+                    <div class="carousel-item">
+                        <div class="row">
+                            <h1>Wednesday</h1>
+                            <div class="col-md-4">
+                                <div class="food-card">
+                                    <img src="https://i.pinimg.com/736x/b9/18/13/b91813930efc111b6f4b3252299e88a8.jpg">
+                                    <div class="food-content">
+                                        <h4>Breakfast</h4>
+                                        <p>Fresh morning</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="food-card">
+                                    <img src="https://i.pinimg.com/1200x/22/63/6b/22636bbc9ff1641671f1a6c588a00cf2.jpg">
+                                    <div class="food-content">
+                                        <h4>Lunch</h4>
+                                        <p>Healthy Lunch</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="food-card">
+                                    <img src="https://i.pinimg.com/1200x/2c/e0/a0/2ce0a0be1f689319ab9cc9f2f64c8e52.jpg">
+                                    <div class="food-content">
+                                        <h4>Dinner</h4>
+                                        <p>Hot & spicy.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <!-- Slide 4 -->
+                    <div class="carousel-item">
+                        <div class="row">
+                            <h1>Thursday</h1>
+                            <div class="col-md-4">
+                                <div class="food-card">
+                                    <img src="https://i.pinimg.com/736x/18/c2/d1/18c2d19d6844374bacf9ee1e7369b13e.jpg">
+                                    <div class="food-content">
+                                        <h4>Cool Morning</h4>
+                                        <p>Delicious.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="food-card">
+                                    <img src="https://i.pinimg.com/736x/64/d8/eb/64d8ebce906f3f21a1af1fd60d6430a0.jpg">
+                                    <div class="food-content">
+                                        <h4>Lunch</h4>
+                                        <p>super afternoon.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="food-card">
+                                    <img src="https://i.pinimg.com/736x/8e/90/93/8e90939fb3e9d2d50ee4e7d34d201102.jpg">
+                                    <div class="food-content">
+                                        <h4>Dinner</h4>
+                                        <p>Exciting Dinner</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Slide 5 -->
+                    <div class="carousel-item">
+                        <div class="row">
+                            <h1>Friday</h1>
+                            <div class="col-md-4">
+                                <div class="food-card">
+                                    <img src="https://i.pinimg.com/736x/0e/96/c2/0e96c2c1a0451aa42fbb67c09c4d57f3.jpg">
+                                    <div class="food-content">
+                                        <h4>Morning</h4>
+                                        <p>Delicious.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="food-card">
+                                    <img src="https://i.pinimg.com/736x/64/d8/eb/64d8ebce906f3f21a1af1fd60d6430a0.jpg">
+                                    <div class="food-content">
+                                        <h4>Lunch</h4>
+                                        <p>Fantastic afternoon.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="food-card">
+                                    <img src="https://i.pinimg.com/736x/a9/8b/fa/a98bfa1cdd1aabea6a075ff05bb01a5d.jpg">
+                                    <div class="food-content">
+                                        <h4>Dinner</h4>
+                                        <p>Lovable dinner.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Slide 6 -->
+                    <div class="carousel-item">
+                        <div class="row">
+                            <h1>Saturday</h1>
+                            <div class="col-md-4">
+                                <div class="food-card">
+                                    <img src="https://i.pinimg.com/1200x/53/7f/47/537f47420625cf4c5c333afc7917581b.jpg">
+                                    <div class="food-content">
+                                        <h4>Good Morning</h4>
+                                        <p>Rayalaseema favorite.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="food-card">
+                                    <img src="https://i.pinimg.com/736x/64/d8/eb/64d8ebce906f3f21a1af1fd60d6430a0.jpg">
+                                    <div class="food-content">
+                                        <h4>Lunch</h4>
+                                        <p>Enjoying lunch.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="food-card">
+                                    <img src="https://i.pinimg.com/736x/8e/90/93/8e90939fb3e9d2d50ee4e7d34d201102.jpg">
+                                    <div class="food-content">
+                                        <h4>Dinner</h4>
+                                        <p>Peaceful Dinner</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Slide 7 -->
+                    <div class="carousel-item">
+                        <div class="row">
+                            <h1>Sunday</h1>
+                            <div class="col-md-4">
+                                <div class="food-card">
+                                    <img src="https://i.pinimg.com/1200x/41/05/2c/41052c50c39a724cb4f06227b0037514.jpg">
+                                    <div class="food-content">
+                                        <h4>Breakfast</h4>
+                                        <p>Peaceful morning.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="food-card">
+                                    <img src="https://i.pinimg.com/1200x/1d/04/0c/1d040c971e896ee05f199a12364b1cc5.jpg">
+                                    <div class="food-content">
+                                        <h4>Lunch</h4>
+                                        <p>super afternoon.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="food-card">
+                                    <img src="https://i.pinimg.com/236x/ad/82/9e/ad829e2028da9c8222ff6212ca796d8d.jpg">
+                                    <div class="food-content">
+                                        <h4>Dinner</h4>
+                                        <p>Exciting Dinner</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Controls -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#foodCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+
+                <button class="carousel-control-next" type="button" data-bs-target="#foodCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+        <!-- Contact Section -->
+<section class="container my-5">
+  <div class="row">
+    
+    <!-- Contact Info -->
+    <div class="col-md-6">
+      <h2>Contact Us</h2>
+      <p>Feel free to reach out to us anytime!</p>
+
+      <p><strong>📍 Address:</strong> Guntur, India</p>
+      <p><strong>📞 Phone:</strong> +91 8096434303</p>
+      <p><strong>📧 Email:</strong> gdboyshostel@gmail.com</p>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="col-md-6">
+      <form>
+        <div class="mb-3">
+          <label>Name</label>
+          <input type="text" class="form-control" placeholder="Enter your name">
+        </div>
+
+        <div class="mb-3">
+          <label>Email</label>
+          <input type="email" class="form-control" placeholder="Enter your email">
+        </div>
+
+        <div class="mb-3">
+          <label>Message</label>
+          <textarea class="form-control" rows="4" placeholder="Your message"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-warning">Send Message</button>
+      </form>
+    </div>
+</div>
+</section>
+
+<!--Images section-->
+<section class="py-5">
+  <div class="container mt-5">
+  <h2>Images Of GD Boys Hostel</h2>
+
+  <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+    
+    <div class="carousel-inner">
+      
+      <div class="carousel-item active">
+        <img src="https://images.jdmagicbox.com/v2/comp/guntur/g7/9999px863.x863.250416174455.t1g7/catalogue/gd-boys-hostel-guntur-hostels-for-men-x0mvfk48cf.jpg" class="d-block w-100" height="400">
+      </div>
+
+      <div class="carousel-item">
+        <img src="https://images.jdmagicbox.com/v2/comp/guntur/g7/9999px863.x863.250416174455.t1g7/catalogue/gd-boys-hostel-guntur-hostels-for-men-gxt1g7z44v.jpg" class="d-block w-100" height="400">
+      </div>
+
+      <div class="carousel-item">
+        <img src="https://content.jdmagicbox.com/v2/comp/guntur/g7/9999px863.x863.250416174455.t1g7/catalogue/gd-boys-hostel-guntur-hostels-for-men-ue4n7kyza9.jpg?imwidth=463.3333333333333" class="d-block w-100" height="400">
+      </div>
+
+    </div>
+
+    <!-- Buttons -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+
+  </div>
+</div>
+</section>
+
+<!-- Payment Section -->
+<section class="container my-5">
+  <div class="row">
+
+    <!-- Payment Info -->
+    <div class="col-md-6">
+      <h2>Payment Details</h2>
+      <p>Please complete your booking by making a payment.</p>
+
+      <p><strong>🏦 Bank Name:</strong> HDFC </p>
+      <p><strong>👤 Account Name:</strong> GD OVERSEAS</p>
+      <p><strong>🔢 Account Number:</strong> 50200104103451</p>
+      <p><strong>🔐 IFSC Code:</strong> HDFC0008273</p>
+      <p><strong>📱 UPI ID:</strong> 8096434303@hdfc</p>
+    </div>
+
+    <!-- Payment Form -->
+    <div class="col-md-6">
+      <form>
+        <div class="mb-3">
+          <label>Name</label>
+          <input type="text" class="form-control" placeholder="Enter your name">
+        </div>
+
+        <div class="mb-3">
+          <label>Amount</label>
+          <input type="number" class="form-control" placeholder="Enter amount">
+        </div>
+
+        <div class="mb-3">
+          <label>Upload Payment Screenshot</label>
+          <input type="file" class="form-control">
+        </div>
+
+        <button type="submit" class="btn btn-success">Submit Payment</button>
+      </form>
+    </div>
+
+   </div>
+
+   <!-- QR Code Section -->
+   <div class="row mt-5">
+    <div class="col-md-12">
+      <div style="text-align:center; padding:30px; background: #f8f9fa; border-radius: 15px;">
+        <h3 style="font-weight: bold; margin-bottom: 20px;">Quick Payment via UPI</h3>
+        <a href="upi://pay?pa=8096434303@hdfc&pn=GD%20OVERSEAS&am=100&cu=INR" target="_blank">
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=upi://pay?pa=8096434303@hdfc&pn=GD%20OVERSEAS&am=100&cu=INR" alt="UPI QR Code" width="250" height="250" style="border-radius: 10px; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+        </a>
+        <p style="margin-top: 20px; font-size: 16px; color: #333; font-weight: bold;">Scan to Pay via UPI</p>
+        <p style="font-size: 14px; color: #666;">Powered by HDFC Bank</p>
+      </div>
+    </div>
+   </div>
+</section>
+
+<!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
